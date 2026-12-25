@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative. — مساحة المتاجر الإبداعية والمشاريع الناشئة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- الشريط العلوي (شفاف فوق أول الصفحة ويتغمق عند التمرير) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#shopSection">المعرض</a>
+        <a href="#shopSection" id="navOffersLink">التخفيضات</a>
+        <a href="#storesSection">المتاجر</a>
+        <button type="button" class="nav-link-btn" data-open="seller">لوحة البائع</button>
+        <button type="button" class="nav-link-btn" data-open="track">تتبع طلبي</button>
+      </nav>
+
+      <a href="#" class="brand-logo" aria-label="Creative">
+        <span class="brand-wordmark" dir="ltr">
+          <svg class="brand-c-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="cGoldHeader" x1="8" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f7dfb3" />
+                <stop offset="52%" stop-color="#d8a256" />
+                <stop offset="100%" stop-color="#a86d28" />
+              </linearGradient>
+            </defs>
+            <path d="M52 11 A29 29 0 1 0 52 53" stroke="url(#cGoldHeader)" stroke-width="1.3" stroke-linecap="round" opacity="0.55" />
+            <path d="M49 12 L49 23.2 L47.4 23.2 C45.6 17.2 40.6 12.8 33 12.8 C22.8 12.8 16.8 21 16.8 32 C16.8 43 22.8 51.2 33 51.2 C40.4 51.2 45.6 47.8 48.4 42.4 L50.6 43.8 C47.2 50.5 40.6 54.6 32.2 54.6 C18.2 54.6 9.2 44.8 9.2 32 C9.2 19.2 18.2 9.4 32.2 9.4 C39.2 9.4 44.6 12.2 47.4 15.2 L47.4 12 Z" fill="url(#cGoldHeader)" />
+            <path d="M36 27.5 L37.3 30.7 L40.5 32 L37.3 33.3 L36 36.5 L34.7 33.3 L31.5 32 L34.7 30.7 Z" fill="#f7dfb3" opacity="0.92" />
+          </svg>
+          <span class="brand-rest">reative<span class="brand-dot">.</span></span>
+        </span>
+        <span class="brand-sub">مساحة المتاجر الإبداعية</span>
+      </a>
+
+      <div class="header-actions">
+        <div class="search-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="globalSearch" placeholder="ابحث عن منتج أو متجر..." autocomplete="off" />
+        </div>
+
+        <button type="button" class="icon-btn" data-open="seller" title="لوحة البائع">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l1-5h16l1 5M5 9v10a1 1 0 001 1h12a1 1 0 001-1V9M9 20v-6h6v6"/></svg>
+        </button>
+
+        <button type="button" class="icon-btn cart-btn" data-open="cart" title="سلة التسوق">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7V5a3 3 0 016 0v2"/></svg>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- القسم الرئيسي (بدون حواف وخلفية ممتدة تحت الهيدر الشفاف) -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-inner">
+        <span class="hero-eyebrow">منصة المتاجر الإبداعية والمشاريع الناشئة</span>
+
+        <h1 class="hero-title">
+          <span class="hero-welcome" dir="ltr">Welcome to <span class="brand-dot">Creative.</span></span>
+          مساحة تجمع <em>إبداعك</em> <br />
+          في متجر واحد
+        </h1>
+
+        <p class="hero-desc">
+          افتح متجرك الخاص خلال دقائق، أضف شعار متجرك ومنتجاتك بصورها الحقيقية، حدد أسعارك والتخفيضات المباشرة، واستقبل طلبات عملائك بتجربة شراء متكاملة.
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" class="btn-light" data-open="seller">
+            افتح متجرك الآن
+            <span class="arrow">←</span>
+          </button>
+          <a href="#shopSection" class="btn-outline-light">
+            تصفح المعرض
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong id="heroStoresCount">0</strong>
+            <span>متاجر مسجّلة</span>
+          </div>
+          <div>
+            <strong id="heroProductsCount">0</strong>
+            <span>منتجاً معروضاً</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>جاهز لإتمام الشراء</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-svg-stage" id="heroArtStage">
+        <img src="hero-tree.jpg" id="heroTreeImg" alt="شجرة بونساي طبيعية في أصيص حجري" />
+      </div>
+
+      <!-- كارت تقييم رضا العملاء التفاعلي -->
+      <div class="hero-glass-card" id="heroRatingCard">
+        <div class="glass-top">
+          <p class="glass-meta">طبيعي ومستدام<br />كميات محدودة<br />صناعة يدوية بعناية</p>
+          <svg class="glass-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M12 22V12M12 12C12 7 16 4 21 4C21 9 18 13 12 13M12 14C12 9 8 6 3 6C3 11 6 15 12 15" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+
+        <div class="glass-rating-row">
+          <strong class="glass-metric" id="heroRatingPct">—</strong>
+          <span class="glass-avg" id="heroRatingAvg">0.0 / 5</span>
+        </div>
+
+        <div class="glass-stars" id="heroQuickStars" aria-label="قيّم تجربتك من 1 إلى 5 نجوم">
+          <button type="button" class="star-btn" data-quick-star="1" title="1 من 5" aria-label="نجمة واحدة">★</button>
+          <button type="button" class="star-btn" data-quick-star="2" title="2 من 5" aria-label="نجمتان">★</button>
+          <button type="button" class="star-btn" data-quick-star="3" title="3 من 5" aria-label="3 نجوم">★</button>
+          <button type="button" class="star-btn" data-quick-star="4" title="4 من 5" aria-label="4 نجوم">★</button>
+          <button type="button" class="star-btn" data-quick-star="5" title="5 من 5" aria-label="5 نجوم">★</button>
+        </div>
+
+        <div class="glass-foot">
+          <span class="glass-caption" id="heroRatingCount">كن أول من يقيّم</span>
+          <button type="button" class="glass-rate-btn" id="openRatingsBtn">عرض / تقييم</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم المتاجر الناشئة -->
+  <section class="section stores-section" id="storesSection">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">ادعم المشاريع الجديدة</span>
+          <h2 class="section-title">المتاجر <em>المنضمّة</em> للمنصة</h2>
+        </div>
+        <button type="button" class="link-underlined" data-open="seller">+ أضف متجرك للمنصة</button>
+      </div>
+      <div class="stores-grid" id="storesGrid"></div>
+    </div>
+  </section>
+
+  <!-- قسم المعرض والمنتجات -->
+  <section class="section shop-section" id="shopSection">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">معرض المنتجات</span>
+          <h2 class="section-title">الأحدث، <em>والتخفيضات</em> المباشرة</h2>
+        </div>
+        <div class="shop-controls">
+          <button type="button" class="chip-toggle" id="offersOnlyBtn">التخفيضات فقط ✦</button>
+          <select id="sortSelect" class="sort-select" aria-label="ترتيب المنتجات">
+            <option value="featured">الأحدث</option>
+            <option value="bestseller">الأكثر مبيعاً</option>
+            <option value="price-asc">السعر: من الأقل</option>
+            <option value="price-desc">السعر: من الأعلى</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="category-tabs" id="categoryTabs"></div>
+        <div class="active-filter-note" id="activeFilterNote" hidden>
+          <span id="activeFilterLabel"></span>
+          <button type="button" id="clearFiltersBtn">إزالة التصفية ×</button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- التذييل -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand-wrap">
+          <span class="brand-wordmark" dir="ltr">
+            <svg class="brand-c-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="cGoldFooter" x1="8" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#f7dfb3" />
+                  <stop offset="52%" stop-color="#d8a256" />
+                  <stop offset="100%" stop-color="#a86d28" />
+                </linearGradient>
+              </defs>
+              <path d="M52 11 A29 29 0 1 0 52 53" stroke="url(#cGoldFooter)" stroke-width="1.3" stroke-linecap="round" opacity="0.55" />
+              <path d="M49 12 L49 23.2 L47.4 23.2 C45.6 17.2 40.6 12.8 33 12.8 C22.8 12.8 16.8 21 16.8 32 C16.8 43 22.8 51.2 33 51.2 C40.4 51.2 45.6 47.8 48.4 42.4 L50.6 43.8 C47.2 50.5 40.6 54.6 32.2 54.6 C18.2 54.6 9.2 44.8 9.2 32 C9.2 19.2 18.2 9.4 32.2 9.4 C39.2 9.4 44.6 12.2 47.4 15.2 L47.4 12 Z" fill="url(#cGoldFooter)" />
+              <path d="M36 27.5 L37.3 30.7 L40.5 32 L37.3 33.3 L36 36.5 L34.7 33.3 L31.5 32 L34.7 30.7 Z" fill="#f7dfb3" opacity="0.92" />
+            </svg>
+            <span class="brand-rest">reative<span class="brand-dot">.</span></span>
+          </span>
+        </div>
+        <p class="footer-desc">
+          منصة مخصّصة لأصحاب المشاريع الجديدة لعرض منتجاتهم وأسعارهم وتخفيضاتهم المباشرة مع تجربة دفع وتتبع طلبات حديثة وسهلة.
+        </p>
+      </div>
+
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#shopSection">تصفح المعرض</a></li>
+          <li><a href="#storesSection">دليل المتاجر</a></li>
+          <li><button type="button" data-open="seller">لوحة البائع</button></li>
+          <li><button type="button" data-open="track">تتبع الطلب</button></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>وسائل الدفع المدعومة</h4>
+        <div class="payment-pills">
+          <span>الدفع عند الاستلام</span>
+          <span>بطاقة بنكية (Visa / Mastercard)</span>
+          <span>إنستاباي (InstaPay)</span>
+          <span>محفظة إلكترونية</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 منصة Creative. جميع البيانات تُحفظ محلياً في متصفحك.</span>
+      <button type="button" class="reset-demo-btn" id="resetLocalBtn">مسح البيانات المحلية</button>
+    </div>
+  </footer>
+
+  <!-- خلفية السلة المنزلقة -->
+  <div class="backdrop" id="cartBackdrop" hidden></div>
+
+  <!-- سلة التسوق -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة التسوق">
+    <div class="drawer-head">
+      <div>
+        <h3>سلة التسوق</h3>
+        <span class="drawer-sub" id="cartDrawerCount">0 منتج</span>
+      </div>
+      <button type="button" class="close-btn" data-close="cart" aria-label="إغلاق">×</button>
+    </div>
+
+    <div class="free-ship-box">
+      <p id="freeShipText">أضف منتجات بقيمة 600 ج.م للحصول على شحن عادي مجاني</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="freeShipFill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="drawer-foot">
+      <div class="totals-list">
+        <div><span>المجموع الفرعي</span><strong id="cartSubtotal">0 ج.م</strong></div>
+        <div id="cartSavingsRow" hidden>
+          <span>وفّرت من التخفيضات</span>
+          <strong class="discount-text" id="cartSavings">0 ج.م</strong>
+        </div>
+        <div><span>الشحن التقديري</span><strong id="cartShipping">0 ج.م</strong></div>
+        <div class="total-grand"><span>الإجمالي</span><strong id="cartTotal">0 ج.م</strong></div>
+      </div>
+
+      <button type="button" class="btn-plum btn-block" id="btnStartCheckout" disabled>
+        إتمام الشراء ←
+      </button>
+    </div>
+  </aside>
+
+  <!-- نافذة عرض تفاصيل المنتج -->
+  <div class="modal-overlay" id="productModal" hidden>
+    <div class="modal-card modal-lg">
+      <button type="button" class="close-btn modal-close" data-close="productModal" aria-label="إغلاق">×</button>
+      <div id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- نافذة إتمام الشراء المطوّرة -->
+  <div class="modal-overlay" id="checkoutModal" hidden>
+    <div class="modal-card modal-xl checkout-modal">
+      <div class="modal-head">
+        <div>
+          <h3 id="checkoutModalTitle">إتمام عملية الشراء</h3>
+          <span class="drawer-sub">خطوات سريعة وواضحة لتأكيد طلبك بأمان</span>
+        </div>
+        <button type="button" class="close-btn" data-close="checkoutModal" aria-label="إغلاق">×</button>
+      </div>
+
+      <div class="checkout-progress-wrap" id="checkoutStepsBar">
+        <div class="checkout-progress-line">
+          <div class="checkout-progress-fill" id="checkoutProgressFill"></div>
+        </div>
+        <div class="checkout-steps">
+          <div class="step-dot active" data-step="1"><span>1</span><strong>بيانات التوصيل</strong></div>
+          <div class="step-dot" data-step="2"><span>2</span><strong>طريقة الدفع</strong></div>
+          <div class="step-dot" data-step="3"><span>3</span><strong>المراجعة والتأكيد</strong></div>
+        </div>
+      </div>
+
+      <div class="checkout-layout" id="checkoutMainGrid">
+        <form id="checkoutForm" class="checkout-form-col" novalidate>
+          <!-- الخطوة 1: بيانات التوصيل -->
+          <div class="checkout-pane" id="checkoutStep1">
+            <h4 class="pane-title">أين نوصّل طلبك؟</h4>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="chkName">الاسم بالكامل *</label>
+                <input type="text" id="chkName" required placeholder="مثال: أحمد محمود" />
+              </div>
+              <div class="form-group">
+                <label for="chkPhone">رقم الهاتف *</label>
+                <input type="tel" id="chkPhone" dir="ltr" required placeholder="01XXXXXXXXX" />
+              </div>
+              <div class="form-group">
+                <label for="chkEmail">البريد الإلكتروني (اختياري)</label>
+                <input type="email" id="chkEmail" dir="ltr" placeholder="name@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="chkGov">المحافظة *</label>
+                <select id="chkGov" required>
+                  <option value="القاهرة">القاهرة</option>
+                  <option value="الجيزة">الجيزة</option>
+                  <option value="الإسكندرية">الإسكندرية</option>
+                  <option value="الدقهلية">الدقهلية</option>
+                  <option value="الشرقية">الشرقية</option>
+                  <option value="القليوبية">القليوبية</option>
+                  <option value="الغربية">الغربية</option>
+                  <option value="المنوفية">المنوفية</option>
+                  <option value="الفيوم">الفيوم</option>
+                  <option value="أسيوط">أسيوط</option>
+                  <option value="أخرى">محافظة أخرى</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="chkAddress">العنوان التفصيلي *</label>
+                <input type="text" id="chkAddress" required placeholder="الحي، الشارع، رقم العمارة والشقة" />
+              </div>
+              <div class="form-group full">
+                <label>سرعة التوصيل</label>
+                <div class="shipping-grid">
+                  <label class="select-tile">
+                    <input type="radio" name="shippingSpeed" value="standard" checked />
+                    <span class="tile-check"></span>
+                    <div class="tile-body">
+                      <div class="tile-head">
+                        <strong>توصيل عادي</strong>
+                        <span class="tile-price" id="stdShipLabel">50 ج.م</span>
+                      </div>
+                      <small>يصل خلال 2 – 4 أيام عمل (مجاني فوق 600 ج.م)</small>
+                    </div>
+                  </label>
+                  <label class="select-tile">
+                    <input type="radio" name="shippingSpeed" value="express" />
+                    <span class="tile-check"></span>
+                    <div class="tile-body">
+                      <div class="tile-head">
+                        <strong>توصيل سريع</strong>
+                        <span class="tile-price">85 ج.م</span>
+                      </div>
+                      <small>أولوية التجهيز والشحن خلال 24 ساعة</small>
+                    </div>
+                  </label>
+                </div>
+              </div>
+              <div class="form-group full">
+                <label for="chkNotes">ملاحظات للمندوب أو البائع</label>
+                <textarea id="chkNotes" rows="2" placeholder="أي تعليمات لتسهيل التسليم..."></textarea>
+              </div>
+            </div>
+            <div class="step-actions">
+              <button type="button" class="btn-outline" data-close="checkoutModal">العودة للمتجر</button>
+              <button type="button" class="btn-plum" id="toStep2Btn">التالي: طريقة الدفع ←</button>
+            </div>
+          </div>
+
+          <!-- الخطوة 2: طريقة الدفع المطوّرة -->
+          <div class="checkout-pane" id="checkoutStep2" hidden>
+            <h4 class="pane-title">اختر طريقة الدفع المناسبة</h4>
+            <div class="payment-tiles">
+              <label class="pay-tile">
+                <input type="radio" name="paymentMethod" value="cod" checked />
+                <div class="pay-tile-top">
+                  <span class="pay-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg>
+                  </span>
+                  <span class="tile-check"></span>
+                </div>
+                <strong>الدفع عند الاستلام</strong>
+                <small>نقداً بعد معاينة الطلب</small>
+              </label>
+
+              <label class="pay-tile">
+                <input type="radio" name="paymentMethod" value="instapay" />
+                <div class="pay-tile-top">
+                  <span class="pay-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span class="tile-check"></span>
+                </div>
+                <strong>إنستاباي (InstaPay)</strong>
+                <small>تحويل لحظي مباشر</small>
+              </label>
+
+              <label class="pay-tile">
+                <input type="radio" name="paymentMethod" value="wallet" />
+                <div class="pay-tile-top">
+                  <span class="pay-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg>
+                  </span>
+                  <span class="tile-check"></span>
+                </div>
+                <strong>محفظة إلكترونية</strong>
+                <small>فودافون، أورنج، اتصالات، WE</small>
+              </label>
+
+              <label class="pay-tile">
+                <input type="radio" name="paymentMethod" value="card" />
+                <div class="pay-tile-top">
+                  <span class="pay-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></svg>
+                  </span>
+                  <span class="tile-check"></span>
+                </div>
+                <strong>بطاقة بنكية</strong>
+                <small>Visa / Mastercard</small>
+              </label>
+            </div>
+
+            <div id="paymentExtraFields" class="payment-panel"></div>
+
+            <div class="step-actions">
+              <button type="button" class="btn-outline" id="backToStep1Btn">→ رجوع للبيانات</button>
+              <button type="button" class="btn-plum" id="toStep3Btn">التالي: مراجعة الطلب ←</button>
+            </div>
+          </div>
+
+          <!-- الخطوة 3: المراجعة والتأكيد -->
+          <div class="checkout-pane" id="checkoutStep3" hidden>
+            <h4 class="pane-title">مراجعة أخيرة قبل إصدار الفاتورة</h4>
+            <div id="checkoutSummary"></div>
+
+            <div class="step-actions">
+              <button type="button" class="btn-outline" id="backToStep2Btn">→ رجوع للدفع</button>
+              <button type="submit" class="btn-plum" id="btnConfirmOrder">تأكيد الطلب وإصدار الفاتورة ✓</button>
+            </div>
+          </div>
+        </form>
+
+        <!-- الملخص الجانبي الثابت -->
+        <aside class="checkout-sidebar" id="checkoutSidebarSummary"></aside>
+      </div>
+
+      <!-- إيصال التأكيد القابل للطباعة -->
+      <div id="checkoutReceipt" hidden></div>
+    </div>
+  </div>
+
+  <!-- نافذة تتبع الطلب -->
+  <div class="modal-overlay" id="trackModal" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>تتبع حالة طلبك</h3>
+        <button type="button" class="close-btn" data-close="trackModal" aria-label="إغلاق">×</button>
+      </div>
+      <form class="inline-search-row" id="trackForm">
+        <input type="text" id="trackInput" dir="ltr" placeholder="CRV-1042" />
+        <button type="submit" class="btn-plum btn-sm">بحث</button>
+      </form>
+      <div id="trackResult" class="track-result"></div>
+      <div class="recent-orders-wrap">
+        <h4>آخر الطلبات على هذا الجهاز</h4>
+        <div id="recentOrdersList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة لوحة البائع (تتضمن رفع صورة المتجر والمنتجات) -->
+  <div class="modal-overlay" id="sellerModal" hidden>
+    <div class="modal-card modal-xl seller-modal">
+      <div class="modal-head">
+        <div>
+          <h3>لوحة البائع وإدارة المتجر</h3>
+          <span class="drawer-sub">أنشئ متجرك، ارفع شعاره، أضف منتجاتك وأسعارك والتخفيضات المباشرة، وتابع طلباتك</span>
+        </div>
+        <button type="button" class="close-btn" data-close="sellerModal" aria-label="إغلاق">×</button>
+      </div>
+
+      <div class="seller-toolbar">
+        <div class="store-switcher">
+          <label for="activeStoreSelect">المتجر النشط:</label>
+          <select id="activeStoreSelect"></select>
+        </div>
+        <div class="seller-tabs" id="sellerTabs">
+          <button type="button" class="seller-tab active" data-tab="overview">نظرة عامة</button>
+          <button type="button" class="seller-tab" data-tab="products">المنتجات</button>
+          <button type="button" class="seller-tab" data-tab="orders">الطلبات</button>
+          <button type="button" class="seller-tab" data-tab="settings">إعدادات المتجر</button>
+        </div>
+      </div>
+
+      <div class="seller-body" id="sellerTabContent"></div>
+    </div>
+  </div>
+
+  <!-- نافذة تقييمات رضا العملاء -->
+  <div class="modal-overlay" id="ratingsModal" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h3>تقييمات رضا العملاء</h3>
+          <span class="drawer-sub">شاركنا رأيك ليظهر المتوسط الحقيقي للجميع</span>
+        </div>
+        <button type="button" class="close-btn" data-close="ratingsModal" aria-label="إغلاق">×</button>
+      </div>
+
+      <div class="ratings-summary-box">
+        <div class="ratings-big-score">
+          <strong id="ratingModalPct">—</strong>
+          <span id="ratingModalAvg">0.0 من 5</span>
+          <small id="ratingModalCount">لا توجد تقييمات بعد</small>
+        </div>
+        <div class="rating-bars" id="ratingBars"></div>
+      </div>
+
+      <form id="ratingForm" class="panel-card">
+        <h4>أضف تقييمك</h4>
+        <div class="modal-star-row">
+          <div class="modal-star-picker" id="modalStarPicker" aria-label="اختيار عدد النجوم">
+            <button type="button" class="modal-star-btn" data-modal-star="1" aria-label="نجمة واحدة">★</button>
+            <button type="button" class="modal-star-btn" data-modal-star="2" aria-label="نجمتان">★</button>
+            <button type="button" class="modal-star-btn" data-modal-star="3" aria-label="3 نجوم">★</button>
+            <button type="button" class="modal-star-btn" data-modal-star="4" aria-label="4 نجوم">★</button>
+            <button type="button" class="modal-star-btn" data-modal-star="5" aria-label="5 نجوم">★</button>
+          </div>
+          <span class="rating-star-label" id="modalStarLabel">اختر عدد النجوم</span>
+        </div>
+
+        <div class="form-grid" style="margin-top: 0.85rem;">
+          <div class="form-group full">
+            <label for="rateName">اسمك (اختياري)</label>
+            <input type="text" id="rateName" maxlength="40" placeholder="مثال: سارة علي" />
+          </div>
+          <div class="form-group full">
+            <label for="rateComment">رأيك أو ملاحظتك (اختياري)</label>
+            <textarea id="rateComment" rows="2" maxlength="240" placeholder="احكيلنا عن تجربتك مع المنصة أو المنتجات..."></textarea>
+          </div>
+          <div class="form-group full">
+            <button type="submit" class="btn-plum btn-block">إرسال التقييم ✓</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="ratings-list" id="ratingsList"></div>
+    </div>
+  </div>
+
+  <!-- إشعارات Toast -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
