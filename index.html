@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative — سوق المتاجر الناشئة والمنتجات اليدوية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- الشريط العلوي -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#shopSection">المتجر</a>
+        <a href="#shopSection" id="navOffersLink">العروض</a>
+        <a href="#storesSection">المتاجر</a>
+        <button type="button" class="nav-link-btn" data-open="seller">لوحة البائع</button>
+        <button type="button" class="nav-link-btn" data-open="track">تتبع طلبي</button>
+      </nav>
+
+            <a href="#" class="brand-logo" aria-label="Creative">
+        <span class="brand-wordmark" dir="ltr">
+          <svg class="brand-c-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="cGoldHeader" x1="8" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f7dfb3" />
+                <stop offset="52%" stop-color="#d8a256" />
+                <stop offset="100%" stop-color="#a86d28" />
+              </linearGradient>
+            </defs>
+            <!-- قوس زخرفي رفيع يحيط بالحرف -->
+            <path d="M52 11 A29 29 0 1 0 52 53" stroke="url(#cGoldHeader)" stroke-width="1.3" stroke-linecap="round" opacity="0.55" />
+            <!-- حرف C كلاسيكي كبير ومزخرف -->
+            <path d="M49 12 L49 23.2 L47.4 23.2 C45.6 17.2 40.6 12.8 33 12.8 C22.8 12.8 16.8 21 16.8 32 C16.8 43 22.8 51.2 33 51.2 C40.4 51.2 45.6 47.8 48.4 42.4 L50.6 43.8 C47.2 50.5 40.6 54.6 32.2 54.6 C18.2 54.6 9.2 44.8 9.2 32 C9.2 19.2 18.2 9.4 32.2 9.4 C39.2 9.4 44.6 12.2 47.4 15.2 L47.4 12 Z" fill="url(#cGoldHeader)" />
+            <!-- لمعة/نجمة صغيرة داخل منحنى الحرف -->
+            <path d="M36 27.5 L37.3 30.7 L40.5 32 L37.3 33.3 L36 36.5 L34.7 33.3 L31.5 32 L34.7 30.7 Z" fill="#f7dfb3" opacity="0.9" />
+          </svg>
+          <span class="brand-rest">reative<span class="brand-dot">.</span></span>
+        </span>
+        <span class="brand-sub">مساحة المتاجر الإبداعية</span>
+      </a>
+
+      <div class="header-actions">
+        <div class="search-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="globalSearch" placeholder="ابحث عن منتج أو متجر..." autocomplete="off" />
+        </div>
+
+        <button type="button" class="icon-btn" data-open="seller" title="لوحة البائع">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l1-5h16l1 5M5 9v10a1 1 0 001 1h12a1 1 0 001-1V9M9 20v-6h6v6"/></svg>
+        </button>
+
+        <button type="button" class="icon-btn cart-btn" data-open="cart" title="سلة التسوق">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7V5a3 3 0 016 0v2"/></svg>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- القسم الرئيسي (Hero) -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-inner">
+        <span class="hero-eyebrow">منصة لأصحاب المشاريع الجديدة</span>
+        <h1 class="hero-title">
+         <span class="hero-welcome" dir="ltr">Welcome to <span class="brand-dot">Creative.</span> </span> 
+        </h1>
+        <p class="hero-desc">
+          اكتشف متاجر مستقلة تصنع منتجاتها بشغف وبكميات محدودة، أو افتح متجرك الخاص خلال دقائق وانشر منتجاتك وعروضك واستقبل طلباتك مباشرة.
+        </p>
+        <div class="hero-actions">
+          <a href="#shopSection" class="btn-light">
+            تسوق الآن
+            <span class="arrow">←</span>
+          </a>
+          <button type="button" class="btn-outline-light" data-open="seller">
+            افتح متجرك مجاناً
+          </button>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong id="heroStoresCount">5</strong>
+            <span>متاجر ناشئة</span>
+          </div>
+          <div>
+            <strong id="heroProductsCount">12</strong>
+            <span>منتجاً متاحاً</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>دفع آمن وتوصيل</span>
+          </div>
+        </div>
+      </div>
+    </div>
+ <div class="hero-visual">
+      <div class="hero-svg-stage" id="heroArtStage">
+        <img src="hero-tree.jpg" alt="شجرة بونساي طبيعية في أصيص حجري" />
+      </div>
+      <div class="hero-glass-card">
+        <div class="glass-top">
+          <p class="glass-meta">طبيعي ومستدام<br />كميات محدودة<br />صناعة يدوية بعناية</p>
+          <svg class="glass-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M12 22V12M12 12C12 7 16 4 21 4C21 9 18 13 12 13M12 14C12 9 8 6 3 6C3 11 6 15 12 15" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <strong class="glass-metric">98%</strong>
+        <span class="glass-caption">تقييم رضا العملاء</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم المتاجر الناشئة -->
+  <section class="section stores-section" id="storesSection">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">ادعم المشاريع الجديدة</span>
+          <h2 class="section-title">متاجر <em>البدايات</em> الملهمة</h2>
+        </div>
+        <button type="button" class="link-underlined" data-open="seller">+ أضف متجرك للمنصة</button>
+      </div>
+      <div class="stores-grid" id="storesGrid"></div>
+    </div>
+  </section>
+
+  <!-- قسم المنتجات -->
+  <section class="section shop-section" id="shopSection">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">أساسيات مختارة بعناية</span>
+          <h2 class="section-title">الأكثر مبيعاً، <em>والعروض</em> المميزة</h2>
+        </div>
+        <div class="shop-controls">
+          <button type="button" class="chip-toggle" id="offersOnlyBtn">العروض فقط ✦</button>
+          <select id="sortSelect" class="sort-select" aria-label="ترتيب المنتجات">
+            <option value="featured">المميزة</option>
+            <option value="bestseller">الأكثر مبيعاً</option>
+            <option value="price-asc">السعر: من الأقل</option>
+            <option value="price-desc">السعر: من الأعلى</option>
+            <option value="newest">الأحدث</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="category-tabs" id="categoryTabs"></div>
+        <div class="active-filter-note" id="activeFilterNote" hidden>
+          <span id="activeFilterLabel"></span>
+          <button type="button" id="clearFiltersBtn">إزالة التصفية ×</button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- شريط العرض الترويجي -->
+  <section class="promo-strip">
+    <div class="container promo-inner">
+      <div>
+        <span class="promo-badge">عرض الترحيب</span>
+        <h3>خصم 10% على أول طلب لك من أي متجر</h3>
+        <p>استخدم الكوبون عند إتمام الشراء، أو أنشئ كوبوناتك الخاصة من لوحة البائع.</p>
+      </div>
+      <div class="promo-code-box">
+        <code id="featuredCouponCode">BIDAYA10</code>
+        <button type="button" class="btn-light" id="copyCouponBtn">نسخ الكوبون</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- التذييل -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+           <div class="footer-brand-wrap">
+          <span class="brand-wordmark" dir="ltr">
+            <svg class="brand-c-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="cGoldFooter" x1="8" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#f7dfb3" />
+                  <stop offset="52%" stop-color="#d8a256" />
+                  <stop offset="100%" stop-color="#a86d28" />
+                </linearGradient>
+              </defs>
+              <path d="M52 11 A29 29 0 1 0 52 53" stroke="url(#cGoldFooter)" stroke-width="1.3" stroke-linecap="round" opacity="0.55" />
+              <path d="M49 12 L49 23.2 L47.4 23.2 C45.6 17.2 40.6 12.8 33 12.8 C22.8 12.8 16.8 21 16.8 32 C16.8 43 22.8 51.2 33 51.2 C40.4 51.2 45.6 47.8 48.4 42.4 L50.6 43.8 C47.2 50.5 40.6 54.6 32.2 54.6 C18.2 54.6 9.2 44.8 9.2 32 C9.2 19.2 18.2 9.4 32.2 9.4 C39.2 9.4 44.6 12.2 47.4 15.2 L47.4 12 Z" fill="url(#cGoldFooter)" />
+              <path d="M36 27.5 L37.3 30.7 L40.5 32 L37.3 33.3 L36 36.5 L34.7 33.3 L31.5 32 L34.7 30.7 Z" fill="#f7dfb3" opacity="0.9" />
+            </svg>
+            <span class="brand-rest">reative<span class="brand-dot">.</span></span>
+          </span>
+        </div>
+        <p class="footer-desc">
+          مساحة تجمع المشاريع الصغيرة والحرفيين في مكان واحد، مع أدوات متكاملة لعرض المنتجات، إدارة العروض، وإتمام الطلبات بسهولة.
+        </p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#shopSection">تصفح المنتجات</a></li>
+          <li><a href="#storesSection">دليل المتاجر</a></li>
+          <li><button type="button" data-open="seller">لوحة البائع</button></li>
+          <li><button type="button" data-open="track">تتبع الطلب</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>كوبونات للتجربة</h4>
+        <ul class="coupon-hints">
+          <li><code>BIDAYA10</code> — خصم 10% (حد أدنى 200 ج.م)</li>
+          <li><code>SAVE100</code> — خصم 100 ج.م (حد أدنى 700 ج.م)</li>
+          <li><code>FREESHIP</code> — شحن مجاني (حد أدنى 250 ج.م)</li>
+        </ul>
+      </div>
+      <div>
+        <h4>طرق الدفع المتاحة</h4>
+        <div class="payment-pills">
+          <span>الدفع عند الاستلام</span>
+          <span>بطاقة بنكية</span>
+          <span>إنستاباي</span>
+          <span>محفظة إلكترونية</span>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 منصة بداية. جميع البيانات تُحفظ محلياً في متصفحك.</span>
+      <button type="button" class="reset-demo-btn" id="resetDemoBtn">إعادة ضبط البيانات الافتراضية</button>
+    </div>
+  </footer>
+
+  <!-- خلفية السلة المنزلقة -->
+  <div class="backdrop" id="cartBackdrop" hidden></div>
+
+  <!-- سلة التسوق -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة التسوق">
+    <div class="drawer-head">
+      <div>
+        <h3>سلة التسوق</h3>
+        <span class="drawer-sub" id="cartDrawerCount">0 منتجات</span>
+      </div>
+      <button type="button" class="close-btn" data-close="cart" aria-label="إغلاق">×</button>
+    </div>
+
+    <div class="free-ship-box">
+      <p id="freeShipText">أضف منتجات بقيمة 600 ج.م للحصول على شحن مجاني</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="freeShipFill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="drawer-foot">
+      <form class="coupon-row" id="couponForm">
+        <input type="text" id="couponInput" placeholder="أدخل كود الخصم (مثال: BIDAYA10)" />
+        <button type="submit" class="btn-plum btn-sm">تطبيق</button>
+      </form>
+      <p class="coupon-msg" id="couponMsg"></p>
+
+      <div class="totals-list">
+        <div><span>المجموع الفرعي</span><strong id="cartSubtotal">0 ج.م</strong></div>
+        <div id="cartDiscountRow" hidden>
+          <span>الخصم <small id="appliedCouponBadge"></small></span>
+          <strong class="discount-text" id="cartDiscount">-0 ج.م</strong>
+        </div>
+        <div><span>الشحن التقديري</span><strong id="cartShipping">50 ج.م</strong></div>
+        <div class="total-grand"><span>الإجمالي</span><strong id="cartTotal">0 ج.م</strong></div>
+      </div>
+
+      <button type="button" class="btn-plum btn-block" id="btnStartCheckout" disabled>
+        إتمام الطلب الآن ←
+      </button>
+    </div>
+  </aside>
+
+  <!-- نافذة عرض تفاصيل المنتج -->
+  <div class="modal-overlay" id="productModal" hidden>
+    <div class="modal-card modal-lg">
+      <button type="button" class="close-btn modal-close" data-close="productModal">×</button>
+      <div id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- نافذة إتمام الشراء (3 خطوات) -->
+  <div class="modal-overlay" id="checkoutModal" hidden>
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <h3>إتمام عملية الشراء</h3>
+        <button type="button" class="close-btn" data-close="checkoutModal">×</button>
+      </div>
+
+      <div class="checkout-steps" id="checkoutStepsBar">
+        <div class="step-dot active" data-step="1"><span>1</span> بيانات التوصيل</div>
+        <div class="step-dot" data-step="2"><span>2</span> طريقة الدفع</div>
+        <div class="step-dot" data-step="3"><span>3</span> المراجعة والتأكيد</div>
+      </div>
+
+      <form id="checkoutForm">
+        <!-- الخطوة 1 -->
+        <div class="checkout-pane" id="checkoutStep1">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>الاسم بالكامل *</label>
+              <input type="text" id="chkName" required placeholder="مثال: أحمد محمود" />
+            </div>
+            <div class="form-group">
+              <label>رقم الهاتف *</label>
+              <input type="tel" id="chkPhone" required placeholder="01XXXXXXXXX" />
+            </div>
+            <div class="form-group">
+              <label>البريد الإلكتروني (اختياري)</label>
+              <input type="email" id="chkEmail" placeholder="name@example.com" />
+            </div>
+            <div class="form-group">
+              <label>المحافظة *</label>
+              <select id="chkGov" required>
+                <option value="القاهرة">القاهرة</option>
+                <option value="الجيزة">الجيزة</option>
+                <option value="الإسكندرية">الإسكندرية</option>
+                <option value="الدقهلية">الدقهلية</option>
+                <option value="الشرقية">الشرقية</option>
+                <option value="القليوبية">القليوبية</option>
+                <option value="الغربية">الغربية</option>
+                <option value="المنوفية">المنوفية</option>
+                <option value="أخرى">محافظة أخرى</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label>العنوان التفصيلي *</label>
+              <input type="text" id="chkAddress" required placeholder="الحي، الشارع، رقم العمارة والشقة" />
+            </div>
+            <div class="form-group full">
+              <label>طريقة الشحن</label>
+              <div class="radio-cards">
+                <label class="radio-card">
+                  <input type="radio" name="shippingSpeed" value="standard" checked />
+                  <div>
+                    <strong>توصيل عادي (2-4 أيام)</strong>
+                    <span>50 ج.م (مجاني فوق 600 ج.م)</span>
+                  </div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="shippingSpeed" value="express" />
+                  <div>
+                    <strong>توصيل سريع (خلال 24 ساعة)</strong>
+                    <span>85 ج.م</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+            <div class="form-group full">
+              <label>ملاحظات للمندوب أو البائع</label>
+              <textarea id="chkNotes" rows="2" placeholder="أي تفاصيل إضافية لتسهيل التوصيل..."></textarea>
+            </div>
+          </div>
+          <div class="step-actions">
+            <span></span>
+            <button type="button" class="btn-plum" id="toStep2Btn">التالي: طريقة الدفع ←</button>
+          </div>
+        </div>
+
+        <!-- الخطوة 2 -->
+        <div class="checkout-pane" id="checkoutStep2" hidden>
+          <div class="payment-options">
+            <label class="radio-card">
+              <input type="radio" name="paymentMethod" value="cod" checked />
+              <div>
+                <strong>الدفع عند الاستلام (COD)</strong>
+                <span>ادفع نقداً للمندوب بعد معاينة الطلب.</span>
+              </div>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="paymentMethod" value="instapay" />
+              <div>
+                <strong>إنستاباي (InstaPay)</strong>
+                <span>تحويل فوري على عنوان الدفع الخاص بالمنصة.</span>
+              </div>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="paymentMethod" value="wallet" />
+              <div>
+                <strong>محفظة إلكترونية (فودافون كاش / أورنج / اتصالات)</strong>
+                <span>تحويل سريع برقم الهاتف وتأكيد العملية.</span>
+              </div>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="paymentMethod" value="card" />
+              <div>
+                <strong>بطاقة بنكية (Visa / Mastercard)</strong>
+                <span>نموذج محاكاة آمن للتجربة فقط.</span>
+              </div>
+            </label>
+          </div>
+
+          <div id="paymentExtraFields" class="payment-extra"></div>
+
+          <div class="step-actions">
+            <button type="button" class="btn-outline" id="backToStep1Btn">→ رجوع</button>
+            <button type="button" class="btn-plum" id="toStep3Btn">التالي: مراجعة الطلب ←</button>
+          </div>
+        </div>
+
+        <!-- الخطوة 3 -->
+        <div class="checkout-pane" id="checkoutStep3" hidden>
+          <div id="checkoutSummary"></div>
+          <div class="step-actions">
+            <button type="button" class="btn-outline" id="backToStep2Btn">→ رجوع</button>
+            <button type="submit" class="btn-plum" id="btnConfirmOrder">تأكيد الطلب وإصدار الفاتورة ✓</button>
+          </div>
+        </div>
+      </form>
+
+      <!-- إيصال التأكيد -->
+      <div id="checkoutReceipt" hidden></div>
+    </div>
+  </div>
+
+  <!-- نافذة تتبع الطلب -->
+  <div class="modal-overlay" id="trackModal" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>تتبع حالة طلبك</h3>
+        <button type="button" class="close-btn" data-close="trackModal">×</button>
+      </div>
+      <form class="coupon-row" id="trackForm">
+        <input type="text" id="trackInput" placeholder="أدخل رقم الطلب مثل: BDY-1042" />
+        <button type="submit" class="btn-plum btn-sm">بحث</button>
+      </form>
+      <div id="trackResult" class="track-result"></div>
+      <div class="recent-orders-wrap">
+        <h4>آخر الطلبات على هذا الجهاز</h4>
+        <div id="recentOrdersList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة لوحة البائع (Seller Studio) -->
+  <div class="modal-overlay" id="sellerModal" hidden>
+    <div class="modal-card modal-xl seller-modal">
+      <div class="modal-head">
+        <div>
+          <h3>لوحة البائع وإدارة المتجر</h3>
+          <span class="drawer-sub">أنشئ متجرك، أضف منتجاتك وعروضك، وتابع الطلبات الواردة</span>
+        </div>
+        <button type="button" class="close-btn" data-close="sellerModal">×</button>
+      </div>
+
+      <div class="seller-toolbar">
+        <div class="store-switcher">
+          <label for="activeStoreSelect">المتجر النشط:</label>
+          <select id="activeStoreSelect"></select>
+        </div>
+        <div class="seller-tabs" id="sellerTabs">
+          <button type="button" class="seller-tab active" data-tab="overview">نظرة عامة</button>
+          <button type="button" class="seller-tab" data-tab="products">المنتجات</button>
+          <button type="button" class="seller-tab" data-tab="coupons">العروض والكوبونات</button>
+          <button type="button" class="seller-tab" data-tab="orders">الطلبات</button>
+          <button type="button" class="seller-tab" data-tab="settings">إعدادات المتجر</button>
+        </div>
+      </div>
+
+      <div class="seller-body" id="sellerTabContent"></div>
+    </div>
+  </div>
+
+  <!-- إشعارات Toast -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
